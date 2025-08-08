@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Питание</title>
+</head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: rgb(255, 234, 249);
+            height: 100px;
+            width: 100%;
+            display: flex;
+        }
+
+        .header2{
+            background-color: rgb(255, 255, 255);
+            height: 50px;
+            width: 100%;
+            box-shadow: 0 3px 10px rgb(116, 116, 116)
+        }
+        
+        .header3{
+            background-color: rgb(255, 206, 239);
+            height: 380px;
+            width: 100%;
+            display: flex;
+        }
+        
+        .buttons{
+            text-decoration: none;
+            display: flex;
+            justify-content: right;
+            padding-right: 10px;
+            margin-top: 10;
+        }
+
+        .btn1{
+            height: 35px;
+            text-decoration: none;
+            padding: 9px 28px;
+            margin-top: 32px;
+            margin-left: 1000px;
+            border: 1px solid rgb(128, 0, 85);
+            border-radius: 20px;
+            background-color: white;
+            color: rgb(128, 0, 85);
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .btn2{
+            height: 35px;
+            text-decoration: none;
+            padding: 9px 28px;
+            margin-top: 32px;
+            margin-left: 15px;
+            border: 1px solid rgb(128, 0, 85);
+            border-radius: 20px;
+            background-color: white;
+            color: rgb(128, 0, 85);
+            font-weight: bold;
+            font-size: 15px;     
+        }
+        
+        .btn1:hover, .btn2:hover {
+            background-color: rgb(128, 0, 85);
+            color: white;
+            transform: translateY(-5px);
+        }
+        
+        .nav-menu{
+            display: flex;
+            gap: 30px;
+            padding: 14px;
+            padding-left: 50px;
+            font-size: 16px;
+        }
+        
+        .nav-menu a{
+            text-decoration: none;
+            font-weight: lighter;
+            color: rgb(128, 0, 85);
+        }
+        
+        .nav-menu a:hover{
+            transform: translateY(-3px);
+        }
+        
+        .karta-konteyner {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding-top: 40px;
+        }
+        .card {
+            display: flex;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card-text {
+            padding: 15px;
+        }
+
+        .card-text h3 {
+            margin: 0 0 10px;
+            color: rgb(128, 0, 85);
+        }
+
+        .card-text p {
+            margin: 0 0 10px;
+            color: #333;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 17px;
+        }
+
+        .card-text a {
+            color: rgb(128, 0, 85);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .footer{
+            background-color: rgb(254, 224, 244);
+            height: 60px;
+        }
+        .footer p{
+            text-align: center;
+            font-size: 17px;
+            color: rgb(128, 0, 85);
+        }
+
+        @media screen and (max-width: 768px) {
+            .header {
+                height: auto;
+                padding: 10px;
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .header img {
+                height: 50px !important;
+                width: 180px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            
+            .buttons {
+                justify-content: center;
+                margin-top: 10px;
+                padding: 0;
+            }
+            
+            .btn1 {
+                margin-left: 0;
+                margin-top: 0;
+                margin-right: 10px;
+                padding: 8px 20px;
+                font-size: 12px;
+            }
+            
+            .btn2 {
+                margin-left: 0;
+                margin-top: 0;
+                padding: 8px 20px;
+                font-size: 12px;
+            }
+
+            .header2 {
+                height: auto;
+                padding: 5px 0;
+            }
+            
+            .nav-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .karta-konteyner {
+                grid-template-columns: 1fr; 
+                gap: 20px;
+                padding: 20px 15px;
+                max-width: 100%;
+            }
+            
+            .card {
+                flex-direction: column; 
+                max-width: 100%;
+            }
+
+            .card img {
+                width: 100% !important;
+                height: 200px !important;
+                object-fit: cover;
+            }
+            
+            .card-text {
+                padding: 15px;
+            }
+            
+            .card-text h3 {
+                font-size: 18px;
+                margin-bottom: 10px;
+            }
+            
+            .card-text p {
+                font-size: 15px !important;
+                line-height: 1.4;
+                margin-bottom: 15px;
+            }
+            
+            .card-text a {
+                font-size: 14px;
+                display: inline-block;
+                margin-top: 5px;
+            }
+
+            .footer {
+                height: auto;
+                padding: 15px;
+            }
+            
+            .footer p {
+                font-size: 14px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .header img {
+                height: 40px !important;
+                width: 150px !important;
+            }
+
+            .btn1, .btn2 {
+                padding: 6px 15px;
+                font-size: 11px;
+            }
+
+            .nav-menu {
+                font-size: 12px;
+                gap: 10px;
+            }
+
+            .karta-konteyner {
+                padding: 15px 10px;
+            }
+
+            .card-text h3 {
+                font-size: 16px;
+            }
+            
+            .card-text p {
+                font-size: 14px !important;
+            }
+            
+            .card-text a {
+                font-size: 13px;
+            }
+        }
+    </style>
+
+    <header class="header">
+        <img src="Снимок экрана 2025-08-01 143718.png" 
+        alt="это мой собственный логотип m'beauty, beauty hacks" 
+        style="height: 80px; width: 260px; margin-top: 10px; padding-left: 10px;">
+    
+        <div class="buttons">
+            <a href="вход.html" class="btn1">Вход</a>
+            <a href="регистрация.html" class="btn2">Регистрация</a>
+        </div>
+    </header>
+
+    <header class="header2">
+            <nav class="nav-menu">
+                <a href="главная.html">Главная</a>
+                <a href="питание.html">Питание</a>
+                <a href="волосы.html">Волосы</a>
+                <a href="кожа.html">Кожа</a>
+                <a href="лицо.html">Лицо</a>
+                <a href="ногти.html">Ногти</a>
+                <a href="прочее.html">Прочее</a>
+            </nav>          
+    </header>
+<body>
+    <div class="karta-konteyner">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/5a/e3/94/5ae394ce2c0be69dab7b1182e11d3a41.jpg" alt="img">
+          <div class="card-text">
+            <h3>Завтрак</h3>
+            <p>На завтрак следует кушать полезную и нормальную пищу. Можно приготовить какие-нибудь боулы с творогом как показано на фотке. </p>
+            <a href="https://gutaclinic.ru/news/idealnyy-zavtrak-vkus-polza-/">Подробнее</a>
+          </div>
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/02/79/e5/0279e5bd18aee4a9ff943dd61acdd8ec.jpg" alt="img">
+            <div class="card-text">
+              <h3>Завтрак</h3>
+              <p>Ещё можете кушать боул с йогуртом и какими нибудь ягодами как клубника, малина или бананы.</p>
+              <a href="https://aif.ru/health/food/poleznye_zavtraki_25_utrennih_receptov">Читать</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/39/f3/9c/39f39c6b521dffe0f336134fe18e83bf.jpg" alt="img">
+            <div class="card-text">
+              <h3>Обед</h3>
+              <p>На обед приготовьте что-то полезное и вкусное чтобы вы не голодали. Например-гречка либо рис. Можете добавить помидоров или огурцов. </p>
+              <a href="https://www.myprotein.ru/blog/zdorovoe-pitanie/prostye-poleznye-retsepty-obed/">Узнать</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/ce/62/1e/ce621e21befb70f25693c02cc55fe8f8.jpg" alt="img">
+            <div class="card-text">
+              <h3>Обед</h3>
+              <p>Или сварите яйцо и добавить курицу чтобы было сытно. К ним вдобавок приготовьте салат либо обычно нарежьте овощи. </p>
+              <a href="https://www.iamcook.ru/section/7901">Подробнее</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/1e/1b/2b/1e1b2b0d393f599d47653ccf986c0dd3.jpg" alt="img">
+            <div class="card-text">
+              <h3>Перекус</h3>
+              <p>Во время перекуса можно кушать какой-то протеиновый батончик или мало-каллорийных печеньек. Попейте обычную воду или йогурт.</p>
+              <a href="https://primekraft.ru/articles/pravilnyie-poleznyie-perekusyi-na-pp-pitanii-variantyi-i-retseptyi/?srsltid=AfmBOoqa7pBAAKvSdsJoKdUxukrooRx2IWW2LRprXyl3YzeVJ-p2qus8">Читать</a>
+            </div>
+          </div>
+      
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/be/79/2a/be792a07862474eca6cbc18b13075506.jpg" alt="img">
+            <div class="card-text">
+              <h3>Перекус</h3>
+              <p>Далее можно приготовить бутербродиков как на фото. С ними можете выпить чашку чая или обычную воду.</p>
+              <a href="https://www.kp.ru/family/eda/poleznyj-perekus/">Узнать</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/b9/6f/12/b96f1265e11b1a98b70fd7d2e540314f.jpg" alt="img">
+            <div class="card-text">
+              <h3>Ужин</h3>
+              <p>Чтобы не голодать- ешьте побольше но полезно! Например курица и гречка с салатом (фото).</p>
+              <a href="https://www.iamcook.ru/section/7734">Узнать</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/bd/ac/8b/bdac8bb4524c64df0833058cb2b7812a.jpg" alt="img">
+            <div class="card-text">
+              <h3>Ужин</h3>
+              <p>Ещё можете покушать варенный рис с курочкой. Это полезно и сытно. С ним поешьте салат из овощей. </p>
+              <a href="https://mrdjemiuszero.com/article/top-10-retseptov-dlya-pp-uzhina/?srsltid=ARcRdnqK07MZgbzljzeqyMTC6NdKAlwGkITJt4A3B57V8_P2pxD7LMZM">Узнать</a>
+            </div>
+          </div> 
+            
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/38/ff/b2/38ffb2a9295a9fbe2a97e9f367b9ba12.jpg" alt="img">
+            <div class="card-text">
+              <h3>Водичка</h3>
+              <p>Из напитков пейте обычную воду с лимоном или с огурцами. Это очень полезно!</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/71/6a/ab/716aabb0b3031b3dc8b5499b7c67359d.jpg" alt="img">
+            <div class="card-text">
+              <h3>Смузи</h3>
+              <p>Либо приготовьте смузи из фруктов, ягод. Можете даже с овощами готовить. Или можете приготовить матчу.</p>
+            </div>
+          </div>
+
+          <br> 
+    </div>
+</body>
+    <footer class="footer">
+    <br>
+        <p>© 2025 m'beauty | beauty hacks. Все права защищены.</p>
+    <br>
+    </footer>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лицо</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .header {
+            background-color: rgb(255, 234, 249);
+            height: 100px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            position: relative;
+        }
+        .logo {
+            height: 80px;
+            width: 260px;
+            max-width: 100%;
+            object-fit: contain;
+        }
+        .header2{
+            background-color: rgb(255, 255, 255);
+            min-height: 50px;
+            width: 100%;
+            box-shadow: 0 3px 10px rgb(116, 116, 116);
+        }
+        .header3{
+            background-color: rgb(255, 206, 239);
+            min-height: 515px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .buttons{
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn1, .btn2{
+            height: 35px;
+            text-decoration: none;
+            padding: 9px 28px;
+            border: 1px solid rgb(128, 0, 85);
+            border-radius: 20px;
+            background-color: white;
+            color: rgb(128, 0, 85);
+            font-weight: bold;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .btn1:hover, .btn2:hover {
+            background-color: rgb(128, 0, 85);
+            color: white;
+            transform: translateY(-2px);
+        }
+        .nav-menu{
+            display: flex;
+            gap: 30px;
+            padding: 14px 50px;
+            font-size: 16px;
+            flex-wrap: wrap;
+        }
+        .nav-menu a{
+            text-decoration: none;
+            font-weight: lighter;
+            color: rgb(128, 0, 85);
+            transition: transform 0.3s ease;
+        }
+        .nav-menu a:hover{
+            transform: translateY(-3px);
+        }
+        .content-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .content-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .content-text {
+            color: rgb(128, 0, 85);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: left;
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        .footer{
+            background-color: rgb(254, 224, 244);
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .footer p{
+            text-align: center;
+            font-size: 17px;
+            color: rgb(128, 0, 85);
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                height: auto;
+                padding: 15px;
+                gap: 15px;
+            }
+            .logo {
+                width: 200px;
+                height: 60px;
+            }
+            .buttons {
+                justify-content: center;
+                width: 100%;
+            }
+            .btn1, .btn2 {
+                padding: 8px 20px;
+                font-size: 13px;
+            }
+            .nav-menu {
+                padding: 14px 20px;
+                gap: 15px;
+                justify-content: center;
+                font-size: 14px;
+            }
+            .header3 {
+                padding: 15px;
+            }
+            .content-container {
+                gap: 20px;
+            }
+            .content-text {
+                font-size: 16px;
+                padding: 0 15px;
+                text-align: left;
+            }
+            .footer p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 1024px) and (min-width: 769px) {
+            .header {
+                padding: 0 30px;
+            }
+            .nav-menu {
+                padding: 14px 30px;
+                gap: 20px;
+            }
+            .content-container {
+                flex-direction: column;
+            }
+            .content-text {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                width: 160px;
+                height: 50px;
+            }
+            .nav-menu {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                padding: 20px 15px;
+            }
+            .nav-menu a {
+                padding: 5px 10px;
+            }
+            .btn1, .btn2 {
+                padding: 6px 15px;
+                font-size: 12px;
+                min-width: 80px;
+            }
+            .content-text {
+                font-size: 15px;
+                padding: 0 10px;
+            }
+            .footer p {
+                font-size: 14px;
+                padding: 0 10px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .content-container {
+                flex-direction: row;
+                align-items: flex-start;
+                gap: 50px;
+            }
+            .content-image {
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="Снимок экрана 2025-08-01 143718.png" 
+        alt="это мой собственный логотип m'beauty, beauty hacks" 
+        class="logo">
+    
+        <div class="buttons">
+            <a href="вход.html" class="btn1">Вход</a>
+            <a href="регистрация.html" class="btn2">Регистрация</a>
+        </div>
+    </header>
+
+    <header class="header2">
+        <nav class="nav-menu">
+            <a href="главная.html">Главная</a>
+            <a href="питание.html">Питание</a>
+            <a href="волосы.html">Волосы</a>
+            <a href="кожа.html">Кожа</a>
+            <a href="лицо.html">Лицо</a>
+            <a href="ногти.html">Ногти</a>
+            <a href="прочее.html">Прочее</a>
+        </nav>          
+    </header>
+
+    <header class="header3">
+        <div class="content-container">
+            <img src="https://cdn-st3.vigbo.com/u36944/49011/blog/3881024/4303002/55411469/1000-c946b78f48d9c4d30284ffa4f586d909.jpg" 
+                 class="content-image"
+                 alt="Уход за лицом">
+            
+            <div class="content-text">
+                <p><strong>Этапы утреннего ухода за лицом:</strong><br>
+                Очистите лицо пенкой. Далее сыворотка. Потом мажьте крем под глаза и обычный крем для лица. 
+                и на последок обычнй спф. Если у вас какой-то важный день и у вас прыщи на лице - то заранее на 
+                купите наклейки для прыщей.</p>
+
+                <p>Раз в неделю пользуйтесь масками для лица, маски от чёрных точек или патчи под глаза. 
+                Делайте обьязательно раз в неделю! Если делать такие процедуры каждый день - это может 
+                привести к раздражений.</p>
+
+                <p><strong>Этапы ухода за лицом:</strong><br>
+                Сначала очистите лицо пенкой. Обычно от брендов Round Lab пенки хорошие. 
+                Далее протриайте лицо бумажными полотенцами. Обычным полотенцем я не советую 
+                потому что в них имеются много бактерий а у буумажных давольно таки нет. Далее 
+                очищайте тонером с помощью ватных дисков. Будьте осторожно с ватными дисками - 
+                держите их осторожно, в них может накопиться бактерий. Далее пользуйтесь сывороткой. На последок 
+                мажьте кремом для лица и вокруг глаз. На этом вечерний уход заканчивается!</p>
+            </div>
+        </div>
+    </header>
+
+    <footer class="footer">
+        <p>© 2025 m'beauty | beauty hacks. Все права защищены.</p>
+    </footer>
+</body>
+</html>
